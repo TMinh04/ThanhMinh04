@@ -1,0 +1,9 @@
+/* đảm bảo cả cây DOM có chiều cao đầy đủ và không có margin mặc định */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: #f2f4f8; /* nền nhẹ */
+  font-family: Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
+}
